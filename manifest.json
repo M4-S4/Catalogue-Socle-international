@@ -1,0 +1,21 @@
+{
+  "fictilCatalog": 1,
+  "name": "Socle international",
+  "description": "Projets Fictil du Socle international : une matière par tranche d'âge, contenu prêt à l'emploi.",
+  "entries": [
+    {
+      "id": "si-mathematiques-6-8",
+      "name": "Mathématiques 6-8 ans",
+      "description": "414 compétences en 73 modules (âges 6, 7, 8). 343 avec leçon, 3 cartes de révision et quiz de 5 questions. Quiz de positionnement inclus.",
+      "tags": [
+        "mathématiques",
+        "6-8 ans",
+        "socle international"
+      ],
+      "version": "1.0.0",
+      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-mathematiques-6-8.fictil.zip",
+      "sha256": "243824ce21d37689d9681be8d83fba3e3db39e0519808d702a342e29bcd1b7b1",
+      "sizeBytes": 303639
+    }
+  ]
+}
