@@ -1,10 +1,10 @@
 {
  "fictilTrack": 1,
- "exportedAt": "2026-12-09T00:10:13+00:00",
+ "exportedAt": "2026-12-09T23:05:46+00:00",
  "track": {
   "trackId": "si-maths-6-ans",
   "name": "Maths 6 ans",
-  "description": "<p>Les mathématiques de 6 ans, projet par projet. 1 projet disponible pour l'instant, 7 prévus. Une étape est validée quand le projet est terminé.</p>",
+  "description": "<p>Les mathématiques de 6 ans, projet par projet, avec les apprentis de Karvélia. 1 projet disponible pour l'instant, 7 prévus. Une étape est validée quand le projet est terminé.</p>",
   "levelingMode": "PERCENTAGE"
  },
  "items": [
