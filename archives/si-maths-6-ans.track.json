@@ -1,0 +1,24 @@
+{
+ "fictilTrack": 1,
+ "exportedAt": "2026-12-09T00:10:13+00:00",
+ "track": {
+  "trackId": "si-maths-6-ans",
+  "name": "Maths 6 ans",
+  "description": "<p>Les mathématiques de 6 ans, projet par projet. 1 projet disponible pour l'instant, 7 prévus. Une étape est validée quand le projet est terminé.</p>",
+  "levelingMode": "PERCENTAGE"
+ },
+ "items": [
+  {
+   "itemType": "PROJECT",
+   "projectId": "si-maths-6-nombres-20",
+   "label": "Étape 1"
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "name": "Parcours terminé",
+   "percent": 100
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "fictilCatalog": 1,
+  "fictilCatalog": 2,
   "name": "Socle international",
   "description": "Projets Fictil du Socle international : une matière par tranche d'âge, contenu prêt à l'emploi.",
   "entries": [
@@ -15,7 +15,45 @@
       "version": "1.0.0",
       "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-mathematiques-6-8.fictil.zip",
       "sha256": "243824ce21d37689d9681be8d83fba3e3db39e0519808d702a342e29bcd1b7b1",
-      "sizeBytes": 303639
+      "sizeBytes": 303639,
+      "kind": "project",
+      "slug": "si-mathematiques-6-8"
+    },
+    {
+      "id": "si-maths-6-nombres-20",
+      "kind": "project",
+      "name": "Les nombres jusqu'à 20",
+      "description": "Compter, composer et comparer les nombres jusqu'à 20. 14 leçons courtes avec manipulation.",
+      "slug": "si-maths-6-nombres-20",
+      "version": "0.1.0",
+      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-20.fictil.zip",
+      "sha256": "0ca70c871d6cb73f9669d3d406357b833b2161f03d4b5ab59abd7b8a27d27227",
+      "sizeBytes": 19857,
+      "tags": [
+        "mathématiques",
+        "6 ans",
+        "socle international",
+        "pilote"
+      ]
+    },
+    {
+      "id": "si-maths-6-ans",
+      "kind": "track",
+      "name": "Maths 6 ans",
+      "description": "Parcours guidé des mathématiques de 6 ans.",
+      "slug": "si-maths-6-ans",
+      "version": "0.1.0",
+      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-ans.track.json",
+      "sha256": "a65b9954809bdb5398ccb85361981eaffb68217927b85089b520e5a61cfc42b2",
+      "sizeBytes": 548,
+      "requires": [
+        "si-maths-6-nombres-20"
+      ],
+      "tags": [
+        "mathématiques",
+        "6 ans",
+        "parcours guidé"
+      ]
     }
   ]
 }
