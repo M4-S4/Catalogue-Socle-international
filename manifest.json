@@ -37,17 +37,34 @@
       ]
     },
     {
+      "id": "si-maths-6-nombres-100",
+      "kind": "project",
+      "name": "Les nombres jusqu'à 100",
+      "description": "Dizaines, unités et nombres jusqu'à 100 dans le grand entrepôt de Karvélia : barres de dix, grille de 100, nombres en lettres. 12 contrats courts avec scène à manipuler.",
+      "slug": "si-maths-6-nombres-100",
+      "version": "0.1.0",
+      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-100.fictil.zip",
+      "sha256": "e24e6ca0cb210f3c6b9e6380f3227490af13c23b7d249cdd6e09669801f820f2",
+      "sizeBytes": 34143,
+      "tags": [
+        "mathématiques",
+        "6 ans",
+        "socle international"
+      ]
+    },
+    {
       "id": "si-maths-6-ans",
       "kind": "track",
       "name": "Maths 6 ans",
       "description": "Parcours guidé des mathématiques de 6 ans.",
       "slug": "si-maths-6-ans",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-ans.track.json",
-      "sha256": "0932aab36391aaa1dd7cbe5258275bb6fffe7344a29cfa2c692fff1d4ea4d580",
-      "sizeBytes": 581,
+      "sha256": "3135a727a5e5969a50155325c7117fbbde79e596e2dcbcd4dbccaf3504f6056e",
+      "sizeBytes": 671,
       "requires": [
-        "si-maths-6-nombres-20"
+        "si-maths-6-nombres-20",
+        "si-maths-6-nombres-100"
       ],
       "tags": [
         "mathématiques",
