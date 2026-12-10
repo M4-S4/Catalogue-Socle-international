@@ -42,10 +42,10 @@
       "name": "Les nombres jusqu'à 100",
       "description": "Dizaines, unités et nombres jusqu'à 100 dans le grand entrepôt de Karvélia : barres de dix, grille de 100, nombres en lettres. 12 contrats courts avec scène à manipuler.",
       "slug": "si-maths-6-nombres-100",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-100.fictil.zip",
-      "sha256": "e24e6ca0cb210f3c6b9e6380f3227490af13c23b7d249cdd6e09669801f820f2",
-      "sizeBytes": 34143,
+      "sha256": "385e6cf78d6b1455618861fcc6ca7b2b6fa32b210878fe71cf027d0f7cea91d5",
+      "sizeBytes": 34404,
       "tags": [
         "mathématiques",
         "6 ans",
