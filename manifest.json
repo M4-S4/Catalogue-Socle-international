@@ -25,10 +25,10 @@
       "name": "Les nombres jusqu'à 20",
       "description": "Compter, composer et comparer les nombres jusqu'à 20 avec les apprentis de Karvélia. 14 contrats courts avec scène à manipuler.",
       "slug": "si-maths-6-nombres-20",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-20.fictil.zip",
-      "sha256": "91ac460b87a55704a2775eaf7bedf10b3afdac84a82c93af23c5443fa286edb6",
-      "sizeBytes": 24192,
+      "sha256": "70bb874cfce140f2dfc643a71419acbb0d696fcf53246f80a5c07d5817601997",
+      "sizeBytes": 31659,
       "tags": [
         "mathématiques",
         "6 ans",
