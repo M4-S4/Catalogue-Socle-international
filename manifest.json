@@ -1,76 +1,93 @@
 {
-  "fictilCatalog": 2,
-  "name": "Socle international",
-  "description": "Projets Fictil du Socle international : une matière par tranche d'âge, contenu prêt à l'emploi.",
-  "entries": [
-    {
-      "id": "si-mathematiques-6-8",
-      "name": "Mathématiques 6-8 ans",
-      "description": "414 compétences en 73 modules (âges 6, 7, 8). 343 avec leçon, 3 cartes de révision et quiz de 5 questions. Quiz de positionnement inclus.",
-      "tags": [
-        "mathématiques",
-        "6-8 ans",
-        "socle international"
-      ],
-      "version": "1.0.0",
-      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-mathematiques-6-8.fictil.zip",
-      "sha256": "243824ce21d37689d9681be8d83fba3e3db39e0519808d702a342e29bcd1b7b1",
-      "sizeBytes": 303639,
-      "kind": "project",
-      "slug": "si-mathematiques-6-8"
-    },
-    {
-      "id": "si-maths-6-nombres-20",
-      "kind": "project",
-      "name": "Les nombres jusqu'à 20",
-      "description": "Compter, composer et comparer les nombres jusqu'à 20 avec les apprentis de Karvélia. 14 contrats courts avec scène à manipuler.",
-      "slug": "si-maths-6-nombres-20",
-      "version": "0.6.0",
-      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-20.fictil.zip",
-      "sha256": "6eab4dbbb7399525d0c06859d9728525de2e921a2ab68e9e6765e72332ab6a6f",
-      "sizeBytes": 42042,
-      "tags": [
-        "mathématiques",
-        "6 ans",
-        "socle international",
-        "pilote"
-      ]
-    },
-    {
-      "id": "si-maths-6-nombres-100",
-      "kind": "project",
-      "name": "Les nombres jusqu'à 100",
-      "description": "Dizaines, unités et nombres jusqu'à 100 dans le grand entrepôt de Karvélia : barres de dix, grille de 100, nombres en lettres. 12 contrats courts avec scène à manipuler et 3 scènes de fin d'étape.",
-      "slug": "si-maths-6-nombres-100",
-      "version": "0.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-100.fictil.zip",
-      "sha256": "5a030d95dc36f454b2be5445832642985ee007b703ba55c0dffafbdc85cf2822",
-      "sizeBytes": 41929,
-      "tags": [
-        "mathématiques",
-        "6 ans",
-        "socle international"
-      ]
-    },
-    {
-      "id": "si-maths-6-ans",
-      "kind": "track",
-      "name": "Maths 6 ans",
-      "description": "Parcours guidé des mathématiques de 6 ans.",
-      "slug": "si-maths-6-ans",
-      "version": "0.5.0",
-      "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-ans.track.json",
-      "sha256": "3135a727a5e5969a50155325c7117fbbde79e596e2dcbcd4dbccaf3504f6056e",
-      "sizeBytes": 671,
-      "requires": [
-        "si-maths-6-nombres-20",
-        "si-maths-6-nombres-100"
-      ],
-      "tags": [
-        "mathématiques",
-        "6 ans",
-        "parcours guidé"
-      ]
-    }
-  ]
+ "fictilCatalog": 2,
+ "name": "Socle international",
+ "description": "Projets Fictil du Socle international : une matière par tranche d'âge, contenu prêt à l'emploi.",
+ "entries": [
+  {
+   "id": "si-mathematiques-6-8",
+   "name": "Mathématiques 6-8 ans",
+   "description": "414 compétences en 73 modules (âges 6, 7, 8). 343 avec leçon, 3 cartes de révision et quiz de 5 questions. Quiz de positionnement inclus.",
+   "tags": [
+    "mathématiques",
+    "6-8 ans",
+    "socle international"
+   ],
+   "version": "1.0.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-mathematiques-6-8.fictil.zip",
+   "sha256": "243824ce21d37689d9681be8d83fba3e3db39e0519808d702a342e29bcd1b7b1",
+   "sizeBytes": 303639,
+   "kind": "project",
+   "slug": "si-mathematiques-6-8"
+  },
+  {
+   "id": "si-maths-6-nombres-20",
+   "kind": "project",
+   "name": "Les nombres jusqu'à 20",
+   "description": "Compter, composer et comparer les nombres jusqu'à 20 avec les apprentis de Karvélia. 14 contrats courts avec scène à manipuler.",
+   "slug": "si-maths-6-nombres-20",
+   "version": "0.6.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-20.fictil.zip",
+   "sha256": "6eab4dbbb7399525d0c06859d9728525de2e921a2ab68e9e6765e72332ab6a6f",
+   "sizeBytes": 42042,
+   "tags": [
+    "mathématiques",
+    "6 ans",
+    "socle international",
+    "pilote"
+   ]
+  },
+  {
+   "id": "si-maths-6-nombres-100",
+   "kind": "project",
+   "name": "Les nombres jusqu'à 100",
+   "description": "Dizaines, unités et nombres jusqu'à 100 dans le grand entrepôt de Karvélia : barres de dix, grille de 100, nombres en lettres. 12 contrats courts avec scène à manipuler et 3 scènes de fin d'étape.",
+   "slug": "si-maths-6-nombres-100",
+   "version": "0.2.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-nombres-100.fictil.zip",
+   "sha256": "5a030d95dc36f454b2be5445832642985ee007b703ba55c0dffafbdc85cf2822",
+   "sizeBytes": 41929,
+   "tags": [
+    "mathématiques",
+    "6 ans",
+    "socle international"
+   ]
+  },
+  {
+   "id": "si-maths-6-calcul-20",
+   "kind": "project",
+   "name": "Additionner et soustraire jusqu'à 20",
+   "description": "Ajouter, enlever, les signes + − =, les faits jusqu'à 10 et le calcul jusqu'à 20, avec les apprentis de Karvélia. 12 contrats courts avec scène à manipuler et 3 scènes de fin d'étape.",
+   "slug": "si-maths-6-calcul-20",
+   "version": "0.1.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-calcul-20.fictil.zip",
+   "sha256": "eb985c32d4c9c9292f76912c09117d45964b313118b531988d032ba8d5e38d1f",
+   "sizeBytes": 41021,
+   "tags": [
+    "mathématiques",
+    "6 ans",
+    "socle international"
+   ]
+  },
+  {
+   "id": "si-maths-6-ans",
+   "kind": "track",
+   "name": "Maths 6 ans",
+   "description": "Parcours guidé des mathématiques de 6 ans.",
+   "slug": "si-maths-6-ans",
+   "version": "0.6.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-ans.track.json",
+   "sha256": "2fde1f61349c79a944090966595d515a3bc4d36429d84c36f67286b1d3573ff0",
+   "sizeBytes": 769,
+   "requires": [
+    "si-maths-6-nombres-20",
+    "si-maths-6-nombres-100",
+    "si-maths-6-calcul-20"
+   ],
+   "tags": [
+    "mathématiques",
+    "6 ans",
+    "parcours guidé"
+   ]
+  }
+ ]
 }
