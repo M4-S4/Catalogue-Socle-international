@@ -58,10 +58,10 @@
    "name": "Additionner et soustraire jusqu'à 20",
    "description": "Ajouter, enlever, les signes + − =, les faits jusqu'à 10 et le calcul jusqu'à 20, avec les apprentis de Karvélia. 12 contrats courts avec scène à manipuler et 3 scènes de fin d'étape.",
    "slug": "si-maths-6-calcul-20",
-   "version": "0.6.0",
+   "version": "0.6.1",
    "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-calcul-20.fictil.zip",
-   "sha256": "5a48d2b3c84351e7a1162ce837e5ca74dd78f9488b9361768f06fb594cdbc323",
-   "sizeBytes": 2309403,
+   "sha256": "f47b1dc8829a43ab966c44f31bffaee62bceb4b12eeb92794c1ae5152386a60d",
+   "sizeBytes": 2309415,
    "tags": [
     "mathématiques",
     "6 ans",
