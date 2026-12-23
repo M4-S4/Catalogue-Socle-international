@@ -69,6 +69,24 @@
    ]
   },
   {
+   "id": "si-maths-6-calcul-20-vn",
+   "kind": "project",
+   "name": "Additionner et soustraire jusqu'à 20 : pilote visual novel",
+   "description": "Au marché des Balances, l'enfant aide Mira, Tilo, Sora et Borin à retrouver les pierres volées par le Grignote-Chiffre. Quatre leçons racontées comme une histoire, avec voix : ajouter, enlever, écrire avec + − =. Mêmes compétences que le début du cours « Additionner et soustraire jusqu'à 20 ».",
+   "slug": "si-maths-6-calcul-20-vn",
+   "version": "0.1.0",
+   "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-calcul-20-vn.fictil.zip",
+   "sha256": "5740ec06b2ece2e45dd902c64ff936bccf4ccc72444b19857f47bba1e9d9c92f",
+   "sizeBytes": 19172868,
+   "tags": [
+    "mathématiques",
+    "6 ans",
+    "socle international",
+    "pilote",
+    "visual novel"
+   ]
+  },
+  {
    "id": "si-maths-6-ans",
    "kind": "track",
    "name": "Maths 6 ans",
