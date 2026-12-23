@@ -94,8 +94,8 @@
    "slug": "si-maths-6-ans",
    "version": "0.8.1",
    "zipUrl": "https://raw.githubusercontent.com/M4-S4/Catalogue-Socle-international/main/archives/si-maths-6-ans.track.json",
-   "sha256": "efa405c2a573ac7195129937df96cb35cde51a486358da2d3b45a35887a40e28",
-   "sizeBytes": 135014,
+   "sha256": "dcd69f9fae26d12da29703f59f07e2c4a227bbed6d365173157706d9d1067e2d",
+   "sizeBytes": 134975,
    "requires": [
     "si-maths-6-nombres-20",
     "si-maths-6-nombres-100",
